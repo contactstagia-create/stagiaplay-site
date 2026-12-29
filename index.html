@@ -94,6 +94,8 @@ h1{font-size:inherit;font-weight:inherit}
 /* Faux bulletins météo */
 .meteo{background:#2a64cc;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
 .meteo .w>p{margin-top:.7rem}
+.meteo .w>.vrai{margin-top:2.4rem}
+.meteo .vrai a{color:#fff;text-decoration:underline;text-underline-offset:.2em}
 .meteo ul{list-style:none;padding:0;margin:2.4rem auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem 1.75rem}
 .meteo .t{--s:4rem;position:relative;left:auto;top:auto;margin:0 auto 1rem;transform:rotate(-7deg)}
 .meteo li:nth-child(even) .t{transform:rotate(8deg)}
@@ -210,6 +212,7 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 <li><div class="t" aria-hidden="true">W<i>10</i></div><h3>Cet après-midi</h3><p>Rafales de W en bord de mer. Les surfeurs cherchent encore une voyelle.</p></li>
 <li><div class="t" aria-hidden="true">Z<i>10</i></div><h3>Ce soir</h3><p>Retour au calme en mode Zen. Les lettres attendent, le chat dort sur la télécommande.</p></li>
 </ul>
+<p class="vrai">Pour savoir s’il faut vraiment sortir le parapluie, mieux vaut demander à <a href="https://meteofrance.com/" rel="noopener">Météo-France</a>.</p>
 </div></section>
 
 <section class="film"><div class="w">
