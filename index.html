@@ -106,7 +106,9 @@ h1{font-size:inherit;font-weight:inherit}
 .meteo .carte{display:block;width:100%;max-width:62rem;height:auto;margin:2rem auto 0;border-radius:1.25rem;border:4px solid #fff}
 .meteo .w>.vrai{margin-top:2.4rem}
 .meteo .vrai a{color:#fff;text-decoration:underline;text-underline-offset:.2em}
-.meteo ul{list-style:none;padding:0;margin:2.4rem auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem 1.75rem}
+.meteo .duo{display:grid;grid-template-columns:1fr 17rem;gap:2.5rem 3.5rem;align-items:center;max-width:58rem;margin:2.6rem auto 0}
+.meteo .duo video{width:100%;max-width:17rem;aspect-ratio:9/16;object-fit:cover;margin:0 auto;border:4px solid #fff}
+.meteo ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:2.6rem 2rem}
 .meteo .t{--s:4rem;position:relative;left:auto;top:auto;margin:0 auto 1rem;transform:rotate(-7deg)}
 .meteo li:nth-child(even) .t{transform:rotate(8deg)}
 .meteo li p{margin-top:.35rem;line-height:1.45}
@@ -183,7 +185,7 @@ footer a{display:inline-block;padding:.5rem .7rem}
 footer small{display:block;margin-top:.8rem;font-size:.85rem}
 @media(max-width:52rem){
 .how .w{grid-template-columns:1fr}
-.meteo ul{grid-template-columns:1fr 1fr;gap:2rem 1.25rem}
+.meteo .duo{gap:2rem}
 .read ul{grid-template-columns:1fr}
 .avis ul{grid-template-columns:1fr 1fr}
 .modes{grid-template-columns:1fr;gap:1.2rem;margin-top:2rem}
@@ -205,7 +207,9 @@ h2{font-size:1.75rem}
 .art p{line-height:1.55}
 .art p+h2{margin-top:2rem}
 .meteo .carte{max-width:27rem;width:calc(100% + 1.25rem);margin:1.3rem -.625rem 0;border-width:3px;border-radius:1rem}
-.meteo ul{grid-template-columns:1fr;gap:1.1rem;margin-top:1.6rem;text-align:left}
+.meteo .duo{grid-template-columns:1fr;gap:1.8rem;margin-top:1.6rem}
+.meteo .duo video{max-width:15rem;border-width:3px}
+.meteo ul{grid-template-columns:1fr;gap:1.1rem;text-align:left}
 .meteo li{display:grid;grid-template-columns:3.4rem 1fr;column-gap:1.1rem;align-items:start}
 .meteo li .t{--s:3.4rem;grid-row:1/3;margin:.2rem 0 0}
 .meteo li p{margin-top:.1rem}
@@ -281,14 +285,17 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 <section class="meteo" id="meteo"><div class="w">
 <h2>Le bulletin météo des lettres</h2>
 <p>Prévisions valables partout où l’on parle français, établies sans satellite et sans aucun sérieux.</p>
-<!-- Plus tard : la vidéo du bulletin peut prendre la place de ce visuel, une fois validée -->
 <picture><source media="(max-width:700px)" srcset="media/meteo-petit.svg?v=3" width="720" height="1262"><img class="carte" src="media/meteo-large.svg?v=3" width="1200" height="675" loading="lazy" alt="Faux bulletin météo animé : un petit robot montre une carte de France où soleil, pluie de voyelles, brise et éclaircies changent de région du matin au soir, avec les outre-mer et la francophonie."></picture>
+<div class="duo">
 <ul>
 <li><div class="t" aria-hidden="true">A<i>1</i></div><h3>Ce matin</h3><p>Petite pluie de voyelles sur toute la grille. Un premier mot est attendu avant le café.</p></li>
 <li><div class="t" aria-hidden="true">S<i>1</i></div><h3>À midi</h3><p>Grand soleil sur la grille, toutes les cases sont dégagées. Lunettes conseillées pour repérer les mots.</p></li>
 <li><div class="t" aria-hidden="true">W<i>10</i></div><h3>Cet après-midi</h3><p>Légère brise de W en bord de mer. Les surfeurs cherchent encore une voyelle.</p></li>
 <li><div class="t" aria-hidden="true">Z<i>10</i></div><h3>Ce soir</h3><p>Ciel dégagé en mode Zen. Les lettres attendent, le chat dort sur la télécommande.</p></li>
 </ul>
+<!-- À LA SORTIE : remplacer par la version avec badge (AR21) -->
+<video controls playsinline preload="none" poster="media/meteo-robot.webp" width="720" height="1280" aria-label="Vidéo : le robot météo d’AlphaRain présente la météo du jeu de lettres"><source src="media/meteo-robot.mp4" type="video/mp4"></video>
+</div>
 <p class="vrai">Pour savoir s’il faut vraiment sortir le parapluie, ou sa crème solaire, mieux vaut demander à <a href="https://meteofrance.com/" rel="noopener">Météo-France</a>.</p>
 </div></section>
 
