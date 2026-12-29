@@ -3,4 +3,5 @@
 Pages publiques statiques des jeux StagiaPlay (GitHub Pages).
 Aucun script, aucun traceur, aucune donnée privée.
 
-- AlphaRain : `alpharain/confidentialite/`
+- AlphaRain, page de présentation : `index.html` et `media/` (à la sortie : voir le commentaire « À LA SORTIE » dans la page)
+- AlphaRain, confidentialité : `alpharain/confidentialite/` (adresse déclarée dans Google Play : ne pas déplacer)
