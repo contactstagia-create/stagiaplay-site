@@ -138,9 +138,10 @@ h3{font-weight:800;font-size:1.35rem;line-height:1.25}
 /* Faux témoignages */
 .avis{background:linear-gradient(180deg,#12275f,#1d439a);padding:clamp(3rem,7vw,5rem) 0;text-align:center}
 .avis .w>p{margin-top:.7rem;color:#dbe9ff}
-.avis ul{list-style:none;padding:0;margin:2.6rem auto 0;max-width:62rem;display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem 2rem}
+.avis ul{list-style:none;padding:0;margin:2.6rem auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:2.4rem 1.75rem}
 .avis li .t{--s:4rem;position:relative;left:auto;top:auto;margin:0 auto 1rem;transform:rotate(-7deg)}
 .avis li:nth-child(even) .t{transform:rotate(8deg)}
+.avis li .t.env{transform:rotate(174deg)}
 .avis li svg{display:block;overflow:visible;width:4.4rem;height:4rem;margin:0 auto .9rem}
 .avis li p{font-weight:700;font-size:1.25rem;line-height:1.3;text-wrap:balance}
 .avis small{display:block;margin-top:.4rem;font-size:1rem;color:#ffcf4a}
@@ -184,6 +185,7 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 .how .w{grid-template-columns:1fr}
 .meteo ul{grid-template-columns:1fr 1fr;gap:2rem 1.25rem}
 .read ul{grid-template-columns:1fr}
+.avis ul{grid-template-columns:1fr 1fr}
 .modes{grid-template-columns:1fr;gap:1.2rem;margin-top:2rem}
 .hero .w{grid-template-columns:1fr;gap:2.4rem}
 .logo{font-size:min(3.6rem,15vw)}
@@ -337,8 +339,10 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 <li><div class="t" aria-hidden="true">S<i>1</i></div><div><p>«&nbsp;Est-ce que l’écran n’est pas trop glissant&nbsp;?&nbsp;»</p><small>Le S, avant sa première chute</small></div></li>
 <li><div class="t" aria-hidden="true">B<i>3</i></div><div><p>«&nbsp;Quand j’ai vu arriver ce gros doigt sur moi…&nbsp;»</p><small>Le B, baptême de jeu</small></div></li>
 <li><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M24 66a19 19 0 0 1 2-38 29 29 0 0 1 55-6 22 22 0 0 1-3 44Z" fill="#fff"/><circle cx="42" cy="42" r="4" fill="#12275f"/><circle cx="62" cy="42" r="4" fill="#12275f"/><path d="M45 51q7 6 14 0" fill="none" stroke="#12275f" stroke-width="3.500" stroke-linecap="round"/></svg><div><p>«&nbsp;Un jeu qui tombe du ciel, à essayer au plus vite.&nbsp;»</p><small>Le nuage, en toute objectivité</small></div></li>
-<li><div class="t" aria-hidden="true">W<i>10</i></div><div><p>«&nbsp;Une chute maîtrisée.&nbsp;»</p><small>Le W, 10 points</small></div></li>
 <li><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 14V84q0 10 10 10t10-10" fill="none" stroke="#dbe9ff" stroke-width="5" stroke-linecap="round"/><path d="M6 56C8 28 26 14 50 14S92 28 94 56Q86 47 77 56 64 46 50 56 36 46 23 56 14 47 6 56Z" fill="#ffcf4a"/><circle cx="40" cy="36" r="4" fill="#12275f"/><circle cx="60" cy="36" r="4" fill="#12275f"/></svg><div><p>«&nbsp;On en ressort trempé, mais cultivé.&nbsp;»</p><small>Un parapluie</small></div></li>
+<li><div class="t env" aria-hidden="true">O<i>1</i></div><div><p>«&nbsp;Même à l’envers, ça marche encore. Je me sens libre.&nbsp;»</p><small>Le O</small></div></li>
+<li><div class="t env" aria-hidden="true">M<i>2</i></div><div><p>«&nbsp;À l’envers, je gagne 8 points. Pourquoi personne ne me l’a dit&nbsp;?&nbsp;»</p><small>Le M, 2 points</small></div></li>
+<li><div class="t" aria-hidden="true">W<i>10</i></div><div><p>«&nbsp;Moi, on évite de me retourner.&nbsp;»</p><small>Le W, 10 points</small></div></li>
 <li><div class="t" aria-hidden="true">E<i>1</i></div><div><p>«&nbsp;On m’a demandé 14 fois dans la même partie. Je suis épuisé.&nbsp;»</p><small>Le E</small></div></li>
 </ul>
 </div></section>
