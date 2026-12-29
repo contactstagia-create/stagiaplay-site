@@ -91,6 +91,14 @@ h1{font-size:inherit;font-weight:inherit}
 @keyframes fall{from{transform:translateY(-40rem) rotate(-14deg)}85%{transform:none}92%{transform:translateY(-6%)}}
 @keyframes gold{from{background:#f3e2ba}}
 
+/* Faux bulletins météo */
+.meteo{background:#2a64cc;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
+.meteo .w>p{margin-top:.7rem}
+.meteo ul{list-style:none;padding:0;margin:2.4rem auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem 1.75rem}
+.meteo .t{--s:4rem;position:relative;left:auto;top:auto;margin:0 auto 1rem;transform:rotate(-7deg)}
+.meteo li:nth-child(even) .t{transform:rotate(8deg)}
+.meteo li p{margin-top:.35rem;line-height:1.45}
+
 /* Vidéo */
 .film{background:#0f2158;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
 video{display:block;width:100%;height:auto;max-width:56rem;aspect-ratio:16/9;margin:1.8rem auto 0;border-radius:1.1rem;background:#0b1a47}
@@ -152,6 +160,7 @@ footer a{display:inline-block;padding:.5rem .7rem}
 footer small{display:block;margin-top:.8rem;font-size:.85rem}
 @media(max-width:52rem){
 .how .w{grid-template-columns:1fr}
+.meteo ul{grid-template-columns:1fr 1fr;gap:2rem 1.25rem}
 .read ul{grid-template-columns:1fr}
 .modes{grid-template-columns:1fr;gap:1.2rem;margin-top:2rem}
 .hero .w{grid-template-columns:1fr;gap:2.4rem}
@@ -189,6 +198,18 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 <h2>Un jeu de pluie, même quand il fait beau</h2>
 <p class="chapo">Vous êtes tranquillement à la plage, en plein été. Pas un nuage à l’horizon. En attendant la pluie, rien ne détend comme une bonne partie d’AlphaRain, le nouveau jeu de lettres en français, bientôt sur Android.<!-- À LA SORTIE : « disponible sur Android » --></p>
 <p>Ici, ce sont des lettres qui tombent. Parapluie inutile : un doigt suffit pour leur choisir une case. Une lettre se pose, une autre la suit, et peu à peu des mots apparaissent, à l’horizontale comme à la verticale. Il reste à les tracer et à les valider : les lettres disparaissent, la grille respire. Le joueur aussi.</p>
+</div></section>
+
+<!-- FAUX BULLETINS MÉTÉO : pour rire, à renouveler de temps en temps -->
+<section class="meteo"><div class="w">
+<h2>Le bulletin météo des lettres</h2>
+<p>Prévisions établies sans satellite et sans aucun sérieux.</p>
+<ul>
+<li><div class="t" aria-hidden="true">A<i>1</i></div><h3>Ce matin</h3><p>Averse de voyelles sur toute la grille. Risque élevé de mot avant le premier café.</p></li>
+<li><div class="t" aria-hidden="true">S<i>1</i></div><h3>À midi</h3><p>Grand soleil dehors, fortes pluies de consonnes à l’écran. Prévoir la crème solaire, pas le parapluie.</p></li>
+<li><div class="t" aria-hidden="true">W<i>10</i></div><h3>Cet après-midi</h3><p>Rafales de W en bord de mer. Les surfeurs cherchent encore une voyelle.</p></li>
+<li><div class="t" aria-hidden="true">Z<i>10</i></div><h3>Ce soir</h3><p>Retour au calme en mode Zen. Les lettres attendent, le chat dort sur la télécommande.</p></li>
+</ul>
 </div></section>
 
 <section class="film"><div class="w">
