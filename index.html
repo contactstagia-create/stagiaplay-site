@@ -94,6 +94,7 @@ h1{font-size:inherit;font-weight:inherit}
 /* Faux bulletins météo */
 .meteo{background:#2a64cc;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
 .meteo .w>p{margin-top:.7rem}
+.meteo .carte{display:block;width:100%;max-width:62rem;height:auto;margin:2rem auto 0;border-radius:1.25rem;border:4px solid #fff}
 .meteo .w>.vrai{margin-top:2.4rem}
 .meteo .vrai a{color:#fff;text-decoration:underline;text-underline-offset:.2em}
 .meteo ul{list-style:none;padding:0;margin:2.4rem auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem 1.75rem}
@@ -206,6 +207,8 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 <section class="meteo"><div class="w">
 <h2>Le bulletin météo des lettres</h2>
 <p>Prévisions valables partout où l’on parle français, établies sans satellite et sans aucun sérieux.</p>
+<!-- Plus tard : la vidéo du bulletin peut prendre la place de ce visuel, une fois validée -->
+<picture><source media="(max-width:700px)" srcset="media/meteo-petit.webp" width="900" height="1338"><img class="carte" src="media/meteo-large.webp" width="1800" height="1013" loading="lazy" alt="Faux bulletin météo : une présentatrice en ciré jaune montre une carte de France où il pleut des voyelles et où brillent des soleils, avec les outre-mer et la francophonie en encarts."></picture>
 <ul>
 <li><div class="t" aria-hidden="true">A<i>1</i></div><h3>Ce matin</h3><p>Petite pluie de voyelles sur toute la grille. Un premier mot est attendu avant le café.</p></li>
 <li><div class="t" aria-hidden="true">S<i>1</i></div><h3>À midi</h3><p>Grand soleil sur la grille, toutes les cases sont dégagées. Lunettes conseillées pour repérer les mots.</p></li>
