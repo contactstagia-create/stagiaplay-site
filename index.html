@@ -62,6 +62,15 @@ a:focus-visible,video:focus-visible{outline:3px solid #ffcf4a;outline-offset:4px
 h2{font-weight:800;font-size:clamp(1.9rem,5vw,3rem);line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
 .w{width:min(68rem,100% - 2.5rem);margin:auto}
 
+/* Menu */
+nav{position:sticky;top:0;z-index:5;background:#0f2158f2;box-shadow:0 1px 0 #ffffff1f}
+nav .w{display:flex;align-items:center;gap:.4rem}
+nav a{padding:.75rem .8rem;color:#dbe9ff;font-weight:600;font-size:1.05rem;line-height:1.3;text-decoration:none;white-space:nowrap}
+nav a:hover{color:#ffcf4a}
+nav .nom{margin-right:auto;padding-left:0;color:#fff;font-weight:800;font-size:1.3rem}
+section[id]{scroll-margin-top:3rem}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
 /* Accueil */
 .hero{position:relative;overflow:hidden;background:linear-gradient(180deg,#12275f,#1d439a 55%,#2a64cc);padding:clamp(2rem,6vw,5rem) 0 clamp(3rem,7vw,5.5rem)}
 .rain b{position:absolute;top:-130px;width:3px;border-radius:3px;background:#cde4ff;transform:rotate(12deg);animation:rain 2s linear infinite}
@@ -171,12 +180,59 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:1rem;margin-inline:-1.25rem;padding:0 1.25rem 1.8rem}
 .shots li{flex:0 0 72%;max-width:19rem;scroll-snap-align:center}
 }
+/* Téléphone tenu droit : l'accueil tient dans le premier écran */
+@media(max-width:40rem){
+nav .w{width:100%;padding:0 .4rem;justify-content:space-between;gap:0}
+nav .nom{display:none}
+nav a{padding:.72rem .5rem;font-size:min(1rem,4.3vw)}
+.w{width:calc(100% - 2rem)}
+h2{font-size:1.75rem}
+.art,.meteo,.film,.how,.mood,.read,.quiz{padding:2.4rem 0}
+.follow{padding-top:2.4rem}
+.art .chapo{font-size:1.2rem;line-height:1.45}
+.art p{line-height:1.55}
+.art p+h2{margin-top:2rem}
+.meteo .carte{max-width:27rem;width:calc(100% + 1.25rem);margin:1.3rem -.625rem 0;border-width:3px;border-radius:1rem}
+.meteo ul{grid-template-columns:1fr;gap:1.1rem;margin-top:1.6rem;text-align:left}
+.meteo li{display:grid;grid-template-columns:3.4rem 1fr;column-gap:1.1rem;align-items:start}
+.meteo li .t{--s:3.4rem;grid-row:1/3;margin:.2rem 0 0}
+.meteo li p{margin-top:.1rem}
+.meteo .w>.vrai{margin-top:1.6rem}
+.how img{max-width:15rem}
+.shots{margin-inline:-1rem;padding-inline:1rem}
+.modes{gap:.9rem}
+aside{margin-top:2.2rem;padding:1.3rem 1.1rem}
+aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
+.read ul{gap:.8rem}
+.read a{padding:1.1rem 1rem}
+.nets{display:grid;grid-template-columns:1fr 1fr}
+.nets a{justify-content:center;padding:.8rem .5rem}
+}
+@media(max-width:40rem) and (orientation:portrait){
+.hero{height:calc(100svh - 2.75rem);min-height:29rem;max-height:46rem;padding:0}
+.hero .w{height:100%;display:flex;flex-direction:column;justify-content:space-evenly;gap:0}
+.logo{font-size:min(3.3rem,14vw,8svh)}
+.kind{font-size:1.15rem;margin-top:.2rem}
+.slogan{font-size:min(1.7rem,4.6svh);margin-top:.5rem}
+.sub{margin:.5rem auto .6rem;font-size:min(.95rem,4.2vw);line-height:1.45}
+.soon{font-size:1.4rem}
+.scene{--s:min(16.4vw,9.4svh,5rem);margin:0 auto}
+}
+/* Téléphone couché : deux colonnes */
+@media(max-width:60rem) and (max-height:30rem) and (orientation:landscape){
+.hero{padding:1rem 0 1.4rem}
+.hero .w{grid-template-columns:1.1fr 1fr;gap:1rem}
+.logo{font-size:2.6rem}
+.kind,.sub{font-size:1rem}.sub{margin:.4rem auto .5rem}.slogan{font-size:1.4rem}.soon{font-size:1.25rem}
+.scene{--s:min(8vw,20svh)}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.rain{display:none}}
 </style>
 </head>
 <body>
+<nav aria-label="Menu"><div class="w"><a class="nom" href="#haut">AlphaRain</a><a href="#meteo">Météo</a><a href="#video">Vidéo</a><a href="#jeu">Le jeu</a><a href="#mots">Les mots</a><a href="#suivre">Suivre</a></div></nav>
 <main>
-<section class="hero">
+<section class="hero" id="haut">
 <div class="rain" aria-hidden="true"><b style="left:0.7%;height:56px;opacity:0.32;animation-duration:2.27s;animation-delay:-0.27s"></b><b style="left:4.2%;height:85px;opacity:0.38;animation-duration:2.72s;animation-delay:-2.30s"></b><b style="left:8.9%;height:84px;opacity:0.22;animation-duration:2.69s;animation-delay:-2.48s"></b><b style="left:13.1%;height:110px;opacity:0.38;animation-duration:2.76s;animation-delay:-2.42s"></b><b style="left:18.8%;height:62px;opacity:0.17;animation-duration:2.01s;animation-delay:-2.60s"></b><b style="left:23.4%;height:104px;opacity:0.37;animation-duration:1.72s;animation-delay:-1.82s"></b><b style="left:26.6%;height:82px;opacity:0.19;animation-duration:1.95s;animation-delay:-0.84s"></b><b style="left:31.5%;height:102px;opacity:0.36;animation-duration:2.37s;animation-delay:-0.90s"></b><b style="left:35.5%;height:86px;opacity:0.32;animation-duration:2.04s;animation-delay:-2.30s"></b><b style="left:37.5%;height:77px;opacity:0.29;animation-duration:2.20s;animation-delay:-0.48s"></b><b style="left:41.9%;height:102px;opacity:0.34;animation-duration:1.71s;animation-delay:-1.39s"></b><b style="left:48.1%;height:83px;opacity:0.27;animation-duration:2.26s;animation-delay:-1.03s"></b><b style="left:52.2%;height:62px;opacity:0.14;animation-duration:2.88s;animation-delay:-1.91s"></b><b style="left:54.6%;height:61px;opacity:0.22;animation-duration:2.65s;animation-delay:-0.96s"></b><b style="left:59.1%;height:107px;opacity:0.21;animation-duration:2.78s;animation-delay:-2.12s"></b><b style="left:62.3%;height:87px;opacity:0.29;animation-duration:1.93s;animation-delay:-0.99s"></b><b style="left:66.1%;height:79px;opacity:0.13;animation-duration:2.10s;animation-delay:-0.25s"></b><b style="left:72.6%;height:68px;opacity:0.33;animation-duration:2.94s;animation-delay:-0.05s"></b><b style="left:74.7%;height:59px;opacity:0.34;animation-duration:2.17s;animation-delay:-2.83s"></b><b style="left:79.8%;height:102px;opacity:0.14;animation-duration:2.46s;animation-delay:-2.68s"></b><b style="left:82.9%;height:66px;opacity:0.23;animation-duration:2.95s;animation-delay:-0.99s"></b><b style="left:86.1%;height:52px;opacity:0.25;animation-duration:2.11s;animation-delay:-2.41s"></b><b style="left:93.2%;height:86px;opacity:0.15;animation-duration:2.97s;animation-delay:-1.27s"></b><b style="left:94.9%;height:53px;opacity:0.14;animation-duration:2.63s;animation-delay:-1.79s"></b><b style="left:1.3%;height:88px;opacity:0.13;animation-duration:2.29s;animation-delay:-0.75s"></b><b style="left:5.5%;height:57px;opacity:0.35;animation-duration:2.01s;animation-delay:-2.99s"></b></div>
 <div class="w">
 <div class="pitch">
@@ -204,11 +260,11 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 </div></section>
 
 <!-- FAUX BULLETINS MÉTÉO : pour rire, à renouveler de temps en temps. Autant de beau temps que de pluie, aucun cliché régional, penser aux outre-mer et aux francophones. Orage ordinaire permis, jamais d’ouragan, d’inondation ni d’autre catastrophe -->
-<section class="meteo"><div class="w">
+<section class="meteo" id="meteo"><div class="w">
 <h2>Le bulletin météo des lettres</h2>
 <p>Prévisions valables partout où l’on parle français, établies sans satellite et sans aucun sérieux.</p>
 <!-- Plus tard : la vidéo du bulletin peut prendre la place de ce visuel, une fois validée -->
-<picture><source media="(max-width:700px)" srcset="media/meteo-petit.svg" width="720" height="1090"><img class="carte" src="media/meteo-large.svg" width="1200" height="675" loading="lazy" alt="Faux bulletin météo animé : un petit robot montre une carte de France où soleil, pluie de voyelles, brise et éclaircies changent de région du matin au soir, avec les outre-mer et la francophonie."></picture>
+<picture><source media="(max-width:700px)" srcset="media/meteo-petit.svg?v=3" width="720" height="1262"><img class="carte" src="media/meteo-large.svg?v=3" width="1200" height="675" loading="lazy" alt="Faux bulletin météo animé : un petit robot montre une carte de France où soleil, pluie de voyelles, brise et éclaircies changent de région du matin au soir, avec les outre-mer et la francophonie."></picture>
 <ul>
 <li><div class="t" aria-hidden="true">A<i>1</i></div><h3>Ce matin</h3><p>Petite pluie de voyelles sur toute la grille. Un premier mot est attendu avant le café.</p></li>
 <li><div class="t" aria-hidden="true">S<i>1</i></div><h3>À midi</h3><p>Grand soleil sur la grille, toutes les cases sont dégagées. Lunettes conseillées pour repérer les mots.</p></li>
@@ -218,12 +274,12 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 <p class="vrai">Pour savoir s’il faut vraiment sortir le parapluie, ou sa crème solaire, mieux vaut demander à <a href="https://meteofrance.com/" rel="noopener">Météo-France</a>.</p>
 </div></section>
 
-<section class="film"><div class="w">
+<section class="film" id="video"><div class="w">
 <h2>Le jeu en 38 secondes</h2>
 <video controls playsinline preload="none" poster="media/video.jpg" width="1280" height="720" aria-label="Vidéo de présentation d’AlphaRain"><source src="media/alpharain.mp4" type="video/mp4"></video>
 </div></section>
 
-<section class="how"><div class="w">
+<section class="how" id="jeu"><div class="w">
 <div>
 <h2>Valider ou attendre, tout est là</h2>
 <p>Rien n’oblige à valider un mot dès qu’il apparaît. Patienter permet de l’allonger, d’atteindre les cases bonus placées plus haut, ou de croiser plusieurs mots autour d’une même lettre. Jusqu’à quatre mots, parfois, d’un seul geste.</p>
@@ -272,7 +328,7 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 <h2>En bref</h2>
 <dl>
 <div><dt>Genre</dt><dd>Application de jeu de lettres et de mots croisés, en solo ou en défi entre amis</dd></div>
-<div><dt>Langue</dt><dd>Français, plus de 190 000 mots</dd></div>
+<div><dt>Langue</dt><dd>Français, plus de 190&nbsp;000 mots</dd></div>
 <div><dt>Difficulté</dt><dd>Cinq niveaux, de Facile à Expert</dd></div>
 <div><dt>Appareils</dt><dd>Téléphones et tablettes, à partir d’Android 7</dd></div>
 <div><dt>Météo</dt><dd>Pluie de lettres, sous tous les ciels</dd></div>
@@ -284,7 +340,7 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 </div></section>
 </article>
 
-<section class="read"><div class="w">
+<section class="read" id="mots"><div class="w">
 <h2>Pour le plaisir des mots</h2>
 <ul>
 <li><a href="mots-avec-k-w-x-y-z/">Mots avec K, W, X, Y et Z<span>Les lettres difficiles, enfin faciles à placer.</span></a></li>
@@ -301,7 +357,7 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 </div></section>
 </main>
 
-<section class="follow"><div class="w">
+<section class="follow" id="suivre"><div class="w">
 <h2>Suivez l’arrivée d’AlphaRain</h2>
 <p>C’est là que sa date de sortie sera annoncée.</p>
 <ul class="nets">
