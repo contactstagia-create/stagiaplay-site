@@ -99,11 +99,11 @@ video{display:block;width:100%;height:auto;max-width:56rem;aspect-ratio:16/9;mar
 .how{background:#ffcf4a;color:#12275f;padding:clamp(3rem,7vw,5rem) 0}
 .how .w{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center;max-width:58rem}
 .how img{display:block;width:100%;max-width:19rem;height:auto;margin:auto;border-radius:1.1rem;box-shadow:0 12px 28px #6b480055}
-.how ol{list-style:none;counter-reset:n;padding:0;margin:1.8rem 0 0;display:grid;gap:1.5rem}
-.how li{counter-increment:n;display:grid;grid-template-columns:3.2rem 1fr;gap:0 1.1rem}
-.how li::before{content:counter(n);grid-row:span 2;width:3.2rem;height:3.2rem;border-radius:19%;background:linear-gradient(180deg,#fffdf6,#f3e2ba);box-shadow:0 4px 0 #b88617;font-weight:800;font-size:1.8rem;line-height:3.1rem;text-align:center}
+.how .mode{margin-top:1.8rem}
+.how ol{margin:.7rem 0 0;padding-left:1.4rem;display:grid;gap:.6rem}
+.how li::marker{font-weight:800}
 h3{font-weight:800;font-size:1.35rem;line-height:1.25}
-.how>.w p{margin-top:.25rem}
+.how>.w p{margin-top:.9rem}
 
 /* Envie du moment */
 .mood{background:linear-gradient(180deg,#dcebff,#f4f9ff);color:#12275f;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
@@ -115,12 +115,17 @@ h3{font-weight:800;font-size:1.35rem;line-height:1.25}
 .modes dt{font-weight:800;font-size:1.25rem}
 .modes dd{margin:0;color:#33477c}
 
-/* Questions */
-.faq{background:#fff;color:#12275f;padding:clamp(3rem,7vw,5rem) 0}
-.faq .w{max-width:46rem}
-.faq h2{text-align:center}
-.faq h3{margin-top:2rem}
-.faq p{margin-top:.35rem;color:#33477c}
+/* Article */
+.art{background:#fff;color:#12275f;padding:clamp(3rem,7vw,5rem) 0}
+.art .w{max-width:42rem}
+.art p{margin-top:.9rem;color:#2b3f73;line-height:1.65}
+.art p+h2{font-size:clamp(1.5rem,4vw,2rem);margin-top:2.6rem}
+.art .chapo{font-weight:600;font-size:1.3rem;line-height:1.5;color:#12275f;margin-top:1.2rem}
+aside{margin-top:3rem;padding:1.6rem 1.5rem;border-radius:1.1rem;background:#dcebff}
+aside h2{font-size:1.5rem}
+aside dl{margin-top:.8rem}
+aside div{display:grid;grid-template-columns:7rem 1fr;gap:.8rem;padding:.55rem 0;border-top:1px solid #aac6ee}
+aside dt{font-weight:700}aside dd{margin:0}
 
 /* Lectures */
 .read{background:linear-gradient(180deg,#f4f9ff,#dcebff);color:#12275f;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
@@ -179,6 +184,13 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 </div>
 </section>
 
+<article>
+<section class="art"><div class="w">
+<h2>Un jeu où les lettres tombent et les mots se croisent</h2>
+<p class="chapo">Une lettre qui descend, une grille de sept colonnes, plus de 190 000 mots français acceptés : AlphaRain, nouveau jeu de lettres, arrive bientôt sur Android.<!-- À LA SORTIE : « est disponible sur Android » --> Son pari : laisser au joueur le choix du moment où il valide.</p>
+<p>Tout commence par une lettre. Un doigt suffit pour lui choisir une case. Elle se pose, une autre la suit, et peu à peu des mots apparaissent, à l’horizontale comme à la verticale. Il reste à les tracer et à les valider : les lettres disparaissent, la grille respire.</p>
+</div></section>
+
 <section class="film"><div class="w">
 <h2>Le jeu en 38 secondes</h2>
 <video controls playsinline preload="none" poster="media/video.jpg" width="1280" height="720" aria-label="Vidéo de présentation d’AlphaRain"><source src="media/alpharain.mp4" type="video/mp4"></video>
@@ -186,11 +198,14 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 
 <section class="how"><div class="w">
 <div>
-<h2>Comment on joue</h2>
+<h2>Valider ou attendre, tout est là</h2>
+<p>Rien n’oblige à valider un mot dès qu’il apparaît. Patienter permet de l’allonger, d’atteindre les cases bonus placées plus haut, ou de croiser plusieurs mots autour d’une même lettre. Jusqu’à quatre mots, parfois, d’un seul geste.</p>
+<p>Le risque est à la mesure du gain : pendant ce temps, la grille se remplit.</p>
+<h3 class="mode">Comment on joue</h3>
 <ol>
-<li><h3>Placez la lettre</h3><p>Une lettre tombe. Touchez la case où vous la voulez, touchez encore pour la lâcher.</p></li>
-<li><h3>Tracez un mot</h3><p>Glissez le doigt sur ses lettres, de gauche à droite ou de haut en bas, puis validez : elles disparaissent.</p></li>
-<li><h3>Croisez les mots</h3><p>Une même lettre peut servir à deux, trois ou quatre mots. Un seul geste, et ils comptent tous.</p></li>
+<li><b>Placer.</b> On touche la case voulue, puis on touche encore pour lâcher la lettre.</li>
+<li><b>Tracer.</b> On glisse le doigt sur le mot, dans l’ordre de ses lettres.</li>
+<li><b>Valider.</b> Les points tombent, et les mots croisés rapportent une prime.</li>
 </ol>
 </div>
 <img src="media/pose.webp" width="720" height="1280" loading="lazy" alt="La lettre E tombe au-dessus de la colonne qui complète le mot PLUIE.">
@@ -198,38 +213,44 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 
 <section class="mood"><div class="w">
 <h2>Vif le matin, zen le soir</h2>
-<p>Une minute contre la montre ou une partie sans aucune pression : c’est votre envie du moment qui décide.</p>
+<p>Une partie de Chrono tient en une à cinq minutes, le temps d’un trajet. Le mode Zen prend le contre-pied : rien ne tombe tout seul, et la lettre attend que le joueur soit prêt.</p>
 <ul class="shots">
 <li><img src="media/chrono.webp" width="720" height="1280" loading="lazy" alt="Mode Chrono avec 8 secondes restantes et le mot VITE prêt à être validé."></li>
 <li><img src="media/mots-croises.webp" width="720" height="1280" loading="lazy" alt="Grille de jeu où le mot JOUR croise JEU, OUI et NUIT, validés d’un seul geste."></li>
 <li><img src="media/zen.webp" width="720" height="1280" loading="lazy" alt="Mode Zen en thème clair, avec le mot NEIGE tracé et la lettre S qui attend en haut."></li>
 </ul>
 <dl class="modes">
-<div><dt>Carte des niveaux</dt><dd>Toujours un nouveau niveau à débloquer et des étoiles à gagner.</dd></div>
-<div><dt>Zen</dt><dd>Rien ne tombe tout seul : la lettre attend, vous prenez votre temps.</dd></div>
-<div><dt>Classique</dt><dd>Une centaine de lettres pour battre votre record.</dd></div>
+<div><dt>Carte des niveaux</dt><dd>Un parcours sans fin, avec des étoiles à gagner à chaque étape.</dd></div>
+<div><dt>Zen</dt><dd>Aucune pression : la lettre attend, le joueur prend son temps.</dd></div>
+<div><dt>Classique</dt><dd>Une centaine de lettres pour battre son record.</dd></div>
 <div><dt>Défi du jour</dt><dd>Chaque jour, le même tirage pour tous les joueurs.</dd></div>
 <div><dt>Chrono</dt><dd>Le plus de points possible, en 1 à 5 minutes.</dd></div>
 <div><dt>Survie</dt><dd>De plus en plus vite, jusqu’à la grille pleine.</dd></div>
 </dl>
-<p style="margin-top:2rem">La Carte, le Zen et le Classique sont ouverts tout de suite. Vos étoiles ouvrent les autres.</p>
+<p style="margin-top:2rem">La Carte, le Zen et le Classique sont ouverts d’emblée. Les étoiles gagnées ouvrent les autres modes.</p>
 </div></section>
 
-<section class="faq"><div class="w">
-<h2>Vos questions</h2>
-<h3>Est-ce un jeu de mots croisés ?</h3>
-<p>Presque. Il n’y a pas de définitions à deviner : c’est vous qui choisissez les mots, avec les lettres qui tombent. Mais ils se croisent, et c’est là qu’ils rapportent le plus.</p>
-<h3>Quels mots sont acceptés ?</h3>
-<p>Plus de 190 000 mots français, à partir de deux lettres. Un mot rare ? Sa définition s’affiche, et vous pouvez le garder dans votre carnet pour enrichir votre vocabulaire.</p>
-<h3>Peut-on jouer sans connexion Internet ?</h3>
-<p>Oui, partout : dans le train, en avion ou en vacances. Le dictionnaire et les définitions sont dans le jeu.</p>
-<h3>Y a-t-il de la publicité ?</h3>
-<p>Non. Aucune publicité, aucun compte à créer, aucune donnée collectée.</p>
-<h3>Peut-on jouer avec ses amis ?</h3>
-<p>Oui. Envoyez un code : votre ami joue avec le même tirage que vous. Qui fera mieux ?</p>
-<h3>Sur quels appareils ?</h3>
-<p>Les téléphones et tablettes Android, à partir d’Android 7.</p>
+<section class="art"><div class="w">
+<h2>Des mots rares, et leur définition</h2>
+<p>Une ondée ? C’est une pluie soudaine, qui ne dure pas. Quand un mot peu courant est joué, sa définition s’affiche. Le joueur peut le garder dans un carnet, et enrichir son vocabulaire au fil des parties. Le dictionnaire accepte les mots français à partir de deux lettres.</p>
+<h2>Ni publicité, ni connexion</h2>
+<p>AlphaRain se joue sans connexion Internet, dans le train comme en avion : le dictionnaire et les définitions sont dans le jeu. Il n’affiche aucune publicité, ne demande aucun compte et ne collecte aucune donnée.</p>
+<h2>Le même tirage pour deux</h2>
+<p>Pour défier un ami, il suffit de lui envoyer un code. Il reçoit exactement les mêmes lettres, dans le même ordre. Reste à savoir qui en fera le meilleur usage.</p>
+<aside>
+<h2>En bref</h2>
+<dl>
+<div><dt>Genre</dt><dd>Jeu de lettres et de mots croisés, en solo ou en défi entre amis</dd></div>
+<div><dt>Langue</dt><dd>Français, plus de 190 000 mots</dd></div>
+<div><dt>Difficulté</dt><dd>Cinq niveaux, de Facile à Expert</dd></div>
+<div><dt>Appareils</dt><dd>Téléphones et tablettes, à partir d’Android 7</dd></div>
+<div><dt>Éditeur</dt><dd>StagiaPlay</dd></div>
+<!-- À LA SORTIE : mettre à jour cette ligne -->
+<div><dt>Sortie</dt><dd>Bientôt sur Google Play</dd></div>
+</dl>
+</aside>
 </div></section>
+</article>
 
 <section class="read"><div class="w">
 <h2>Pour le plaisir des mots</h2>
