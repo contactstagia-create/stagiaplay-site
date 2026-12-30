@@ -9,15 +9,15 @@ nav .w{display:flex;justify-content:space-between}
 nav a{padding:.75rem .5rem;color:#dbe9ff;font-weight:600;font-size:min(1.05rem,4.3vw);line-height:1.3;text-decoration:none;white-space:nowrap}
 nav a:hover{color:#ffcf4a}
 nav .w{align-items:center}
+nav .nom{display:flex;align-items:center;gap:.5rem;padding:.3rem 0;color:#fff;font-weight:800;font-size:1.3rem}
+nav .nom img{display:block;width:2.4rem;height:2.4rem}
 nav .go{padding:.4rem .7rem;border-radius:.8rem;background:#ffcf4a;color:#12275f;font-weight:700}
 nav .go:hover{background:#ffdf85;color:#12275f}
 .vers a{display:block;padding:.8rem 1.1rem;border-radius:1rem;background:#ffffff1f;color:#fff;font-size:1.05rem;line-height:1.4;text-decoration:none}.vers b{color:#ffcf4a;text-decoration:underline;text-underline-offset:.2em}
 .second{display:inline-block;padding:.85rem .9rem;color:#12275f;font-weight:700}
 header{background:linear-gradient(180deg,#12275f,#1d439a 60%,#2a64cc);color:#fff;padding:1.5rem 0 clamp(2.5rem,6vw,4rem)}
-header h1{font-size:clamp(2.1rem,6vw,3.3rem);margin-top:2rem}
+header h1{font-size:clamp(2.1rem,6vw,3.3rem);margin-top:.8rem}
 header p{margin-top:1rem;font-size:1.2rem;color:#dbe9ff}
-.marque{display:inline-flex;align-items:center;gap:.7rem;color:#fff;text-decoration:none;font-weight:800;font-size:1.6rem}
-.marque svg{width:3.4rem;overflow:visible}.marque i{font-style:normal;color:#8fcbff}
 main{padding:1rem 0 clamp(3rem,7vw,4.5rem)}
 main h2{font-size:clamp(1.6rem,4.5vw,2.1rem);margin-top:2.8rem}
 main h3{font-size:1.25rem;margin-top:1.8rem}
@@ -35,7 +35,7 @@ main p{margin-top:.7rem}main a{color:#1d439a;font-weight:600}
 footer{background:#12275f;color:#dbe9ff;padding:2.2rem 0;text-align:center}
 footer ul{list-style:none;padding:0;margin:.4rem 0 1.2rem}footer a{display:inline-block;padding:.45rem .6rem;color:#fff}
 @media(max-width:40rem){.mots{grid-template-columns:1fr}}
-@media(max-width:40rem){nav .w{width:100%;padding:0 .4rem}.w{width:calc(100% - 2rem)}header{padding:1.1rem 0 1.8rem}header h1{margin-top:1.1rem;font-size:1.9rem}header p{font-size:1.1rem}main h2{margin-top:2.2rem}}
+@media(max-width:40rem){nav .w{width:100%;padding:0 .4rem}nav a{padding:.72rem .3rem;font-size:min(1rem,4.1vw)}nav .nom{padding:.2rem 0 .2rem .1rem}nav .nom span{display:none}nav .nom img{width:2.2rem;height:2.2rem}nav .go{padding:.4rem .6rem}.w{width:calc(100% - 2rem)}header{padding:1.1rem 0 1.8rem}header h1{margin-top:.3rem;font-size:1.9rem}header p{font-size:1.1rem}main h2{margin-top:2.2rem}}
 /* Les acrobates des lettres */
 main .ex{margin:1.2rem 0;padding:1.1rem 1.3rem;border-radius:1rem;background:linear-gradient(180deg,#1d439a,#12275f);color:#fff;font-weight:700;font-size:1.35rem;line-height:1.3;text-align:center;text-wrap:balance}
 main .puces b{min-width:2.4rem}
@@ -45,3 +45,4 @@ summary{padding:.9rem 1.2rem;font-weight:700;cursor:pointer}
 summary:focus-visible{outline:3px solid #ffcf4a}
 details p{margin:0;padding:0 1.2rem 1rem}
 main .note{margin-top:2.4rem;font-size:1rem;color:#33477c}
+.cta .bientot{margin:0 auto 1.1rem;font-weight:700}
