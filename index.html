@@ -174,8 +174,11 @@ aside dt{font-weight:700}aside dd{margin:0}
 /* Lectures */
 .read{background:linear-gradient(180deg,#f4f9ff,#dcebff);color:#12275f;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
 .read ul{list-style:none;padding:0;margin:2rem auto 0;max-width:46rem;display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
-.read a{display:block;height:100%;padding:1.5rem 1.25rem;border-radius:1.1rem;background:#1d439a;color:#fff;text-decoration:none;font-weight:700;font-size:1.25rem;line-height:1.25}
-.read a:hover{background:#12275f}
+.read a{display:flex;flex-direction:column;align-items:center;height:100%;box-shadow:0 6px 16px #12275f40;transition:transform .15s;padding:1.5rem 1.25rem;border-radius:1.1rem;background:#1d439a;color:#fff;text-decoration:none;font-weight:700;font-size:1.25rem;line-height:1.25}
+.read a:hover{background:#12275f;transform:translateY(-3px)}
+.read b{display:flex;align-items:center;gap:.45rem;margin-top:auto;padding-top:.9rem;color:#ffcf4a;font-weight:700;font-size:1.1rem;text-decoration:underline;text-underline-offset:.25em}
+.read b svg{width:1.3rem;height:1.3rem;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:transform .15s}
+.read a:hover b svg{transform:translateX(4px)}
 .read a span{display:block;margin-top:.5rem;font-weight:400;font-size:1rem;line-height:1.45;color:#dbe9ff}
 
 /* Devinette du moment, en écho aux réseaux */
@@ -408,10 +411,10 @@ nav .go{padding:.4rem .7rem;margin:0}
 <section class="read" id="mots"><div class="w">
 <h2>Pour le plaisir des mots</h2>
 <ul>
-<li><a href="mots-avec-k-w-x-y-z/">Mots avec K, W, X, Y et Z<span>Les lettres difficiles, enfin faciles à placer.</span></a></li>
-<li><a href="mots-de-2-et-3-lettres/">Mots de 2 et 3 lettres<span>La liste des petits mots qui dépannent.</span></a></li>
-<li><a href="jeux-de-mots-pour-se-detendre/">5 jeux de mots pour se détendre<span>Seul ou à plusieurs, sans matériel ou presque.</span></a></li>
-<li><a href="acrobates-des-lettres/">Les acrobates des lettres<span>Écrire sans E, ou dans les deux sens : cinq défis à essayer.</span></a></li>
+<li><a href="mots-avec-k-w-x-y-z/">Mots avec K, W, X, Y et Z<span>Les lettres difficiles, enfin faciles à placer.</span><b>Voir les mots<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></b></a></li>
+<li><a href="mots-de-2-et-3-lettres/">Mots de 2 et 3 lettres<span>La liste des petits mots qui dépannent.</span><b>Voir la liste<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></b></a></li>
+<li><a href="jeux-de-mots-pour-se-detendre/">5 jeux de mots pour se détendre<span>Seul ou à plusieurs, sans matériel ou presque.</span><b>Découvrir les jeux<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></b></a></li>
+<li><a href="acrobates-des-lettres/">Les acrobates des lettres<span>Écrire sans E, ou dans les deux sens : cinq défis à essayer.</span><b>Relever les défis<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></b></a></li>
 </ul>
 </div></section>
 
