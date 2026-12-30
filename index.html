@@ -68,6 +68,11 @@ nav .w{display:flex;align-items:center;gap:.4rem}
 nav a{padding:.75rem .8rem;color:#dbe9ff;font-weight:600;font-size:1.05rem;line-height:1.3;text-decoration:none;white-space:nowrap}
 nav a:hover{color:#ffcf4a}
 nav .nom{margin-right:auto;padding-left:0;color:#fff;font-weight:800;font-size:1.3rem}
+nav .go,.bouton{background:#ffcf4a;color:#12275f;font-weight:700;text-decoration:none}
+nav .go{padding:.4rem .9rem;border-radius:.8rem;margin-left:.4rem}
+nav .go:hover,.bouton:hover{background:#ffdf85;color:#12275f}
+.bouton{display:inline-block;padding:.8rem 1.8rem;border-radius:1rem;font-size:1.25rem;line-height:1.3}
+.mood .bouton{background:#12275f;color:#fff;margin-top:1.4rem}.mood .bouton:hover{background:#1d439a}
 section[id]{scroll-margin-top:3.2rem}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
@@ -89,7 +94,7 @@ h1{font-size:inherit;font-weight:inherit}
 .slogan{font-weight:700;font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin-top:.6rem}
 .slogan span{color:#ffcf4a}
 .sub{margin:.9rem auto 1.3rem;color:#dbe9ff;max-width:26rem;text-wrap:balance}
-.soon{display:inline-block;color:#ffcf4a;font-weight:800;font-size:clamp(1.5rem,3vw,1.9rem);line-height:1.2}
+.soon{color:#fff;font-weight:700;font-size:1.3rem;line-height:1.2;margin-bottom:.9rem}
 .scene{--s:min(5.4rem,16.6vw);position:relative;width:calc(var(--s)*5);height:calc(var(--s)*3);margin:auto}
 .t{position:absolute;left:calc(var(--s)*var(--x));top:calc(var(--s)*var(--y));width:calc(var(--s)*.93);height:calc(var(--s)*.93);border-radius:19%;background:linear-gradient(180deg,#fffdf6,#f3e2ba);box-shadow:0 .09em 0 #c4a569,0 .2em .3em #0a154066;color:#142f6e;font-weight:800;font-size:calc(var(--s)*.6);line-height:calc(var(--s)*.9);text-align:center}
 .t i{position:absolute;right:.45em;bottom:.4em;font:700 .24em/1 Outfit,sans-serif}
@@ -126,6 +131,11 @@ video{display:block;width:100%;height:auto;max-width:56rem;aspect-ratio:16/9;mar
 .how li::marker{font-weight:800}
 h3{font-weight:800;font-size:1.35rem;line-height:1.25}
 .how>.w p{margin-top:.9rem}
+
+/* Atouts */
+.atouts{background:#fff;color:#12275f;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
+.atouts ul{list-style:none;padding:0;margin:2.2rem auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.8rem}
+.atouts p{margin-top:.4rem;color:#33477c;line-height:1.45;text-wrap:balance}
 
 /* Envie du moment */
 .mood{background:linear-gradient(180deg,#dcebff,#f4f9ff);color:#12275f;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
@@ -187,6 +197,7 @@ footer small{display:block;margin-top:.8rem;font-size:.85rem}
 .how .w{grid-template-columns:1fr}
 .meteo .duo{gap:2rem}
 .read ul{grid-template-columns:1fr}
+.atouts ul{grid-template-columns:1fr 1fr}
 .avis ul{grid-template-columns:1fr 1fr}
 .modes{grid-template-columns:1fr;gap:1.2rem;margin-top:2rem}
 .hero .w{grid-template-columns:1fr;gap:2.4rem}
@@ -201,7 +212,7 @@ nav .nom{display:none}
 nav a{padding:.72rem .5rem;font-size:min(1rem,4.3vw)}
 .w{width:calc(100% - 2rem)}
 h2{font-size:1.75rem}
-.art,.meteo,.film,.how,.mood,.read,.quiz{padding:2.4rem 0}
+.art,.meteo,.film,.how,.atouts,.mood,.read,.quiz{padding:2.4rem 0}
 .follow{padding-top:2.4rem}
 .art .chapo{font-size:1.2rem;line-height:1.45}
 .art p{line-height:1.55}
@@ -215,6 +226,7 @@ h2{font-size:1.75rem}
 .meteo li p{margin-top:.1rem}
 .meteo .w>.vrai{margin-top:1.6rem}
 .how img{max-width:15rem}
+.atouts ul{grid-template-columns:1fr;gap:1.1rem;margin-top:1.4rem}
 .shots{margin-inline:-1rem;padding-inline:1rem}
 .modes{gap:.9rem}
 .avis{padding:2.4rem 0}
@@ -237,7 +249,9 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 .kind{font-size:1.15rem;margin-top:.2rem}
 .slogan{font-size:min(1.7rem,4.6svh);margin-top:.5rem}
 .sub{margin:.5rem auto .6rem;font-size:min(.95rem,4.2vw);line-height:1.45}
-.soon{font-size:1.4rem}
+.soon{font-size:1.15rem;margin-bottom:.55rem}
+.bouton{padding:.65rem 1.6rem;font-size:1.15rem}
+nav .go{padding:.4rem .7rem;margin:0}
 .scene{--s:min(15.6vw,8.7svh,5rem);margin:0 auto}
 }
 /* Téléphone couché : deux colonnes */
@@ -245,14 +259,15 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 .hero{padding:1rem 0 1.4rem}
 .hero .w{grid-template-columns:1.1fr 1fr;gap:1rem}
 .logo{font-size:2.6rem}
-.kind,.sub{font-size:1rem}.sub{margin:.4rem auto .5rem}.slogan{font-size:1.4rem}.soon{font-size:1.25rem}
+.kind,.sub{font-size:1rem}.sub{margin:.4rem auto .5rem}.slogan{font-size:1.4rem}.soon{font-size:1.1rem;margin-bottom:.5rem}.bouton{padding:.5rem 1.4rem;font-size:1.1rem}
 .scene{--s:min(8vw,20svh)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.rain{display:none}}
 </style>
 </head>
 <body>
-<nav aria-label="Menu"><div class="w"><a class="nom" href="#haut">AlphaRain</a><a href="#meteo">Météo</a><a href="#video">Vidéo</a><a href="#jeu">Le jeu</a><a href="#mots">Les mots</a><a href="#suivre">Suivre</a></div></nav>
+<!-- À LA SORTIE : « Suivre » devient « Installer », avec le lien Google Play -->
+<nav aria-label="Menu"><div class="w"><a class="nom" href="#haut">AlphaRain</a><a href="#video">Vidéo</a><a href="#jeu">Le jeu</a><a href="#meteo">Météo</a><a href="#mots">Les mots</a><a class="go" href="#suivre">Suivre</a></div></nav>
 <main>
 <section class="hero" id="haut">
 <div class="rain" aria-hidden="true"><b style="left:0.7%;height:56px;opacity:0.32;animation-duration:2.27s;animation-delay:-0.27s"></b><b style="left:4.2%;height:85px;opacity:0.38;animation-duration:2.72s;animation-delay:-2.30s"></b><b style="left:8.9%;height:84px;opacity:0.22;animation-duration:2.69s;animation-delay:-2.48s"></b><b style="left:13.1%;height:110px;opacity:0.38;animation-duration:2.76s;animation-delay:-2.42s"></b><b style="left:18.8%;height:62px;opacity:0.17;animation-duration:2.01s;animation-delay:-2.60s"></b><b style="left:23.4%;height:104px;opacity:0.37;animation-duration:1.72s;animation-delay:-1.82s"></b><b style="left:26.6%;height:82px;opacity:0.19;animation-duration:1.95s;animation-delay:-0.84s"></b><b style="left:31.5%;height:102px;opacity:0.36;animation-duration:2.37s;animation-delay:-0.90s"></b><b style="left:35.5%;height:86px;opacity:0.32;animation-duration:2.04s;animation-delay:-2.30s"></b><b style="left:37.5%;height:77px;opacity:0.29;animation-duration:2.20s;animation-delay:-0.48s"></b><b style="left:41.9%;height:102px;opacity:0.34;animation-duration:1.71s;animation-delay:-1.39s"></b><b style="left:48.1%;height:83px;opacity:0.27;animation-duration:2.26s;animation-delay:-1.03s"></b><b style="left:52.2%;height:62px;opacity:0.14;animation-duration:2.88s;animation-delay:-1.91s"></b><b style="left:54.6%;height:61px;opacity:0.22;animation-duration:2.65s;animation-delay:-0.96s"></b><b style="left:59.1%;height:107px;opacity:0.21;animation-duration:2.78s;animation-delay:-2.12s"></b><b style="left:62.3%;height:87px;opacity:0.29;animation-duration:1.93s;animation-delay:-0.99s"></b><b style="left:66.1%;height:79px;opacity:0.13;animation-duration:2.10s;animation-delay:-0.25s"></b><b style="left:72.6%;height:68px;opacity:0.33;animation-duration:2.94s;animation-delay:-0.05s"></b><b style="left:74.7%;height:59px;opacity:0.34;animation-duration:2.17s;animation-delay:-2.83s"></b><b style="left:79.8%;height:102px;opacity:0.14;animation-duration:2.46s;animation-delay:-2.68s"></b><b style="left:82.9%;height:66px;opacity:0.23;animation-duration:2.95s;animation-delay:-0.99s"></b><b style="left:86.1%;height:52px;opacity:0.25;animation-duration:2.11s;animation-delay:-2.41s"></b><b style="left:93.2%;height:86px;opacity:0.15;animation-duration:2.97s;animation-delay:-1.27s"></b><b style="left:94.9%;height:53px;opacity:0.14;animation-duration:2.63s;animation-delay:-1.79s"></b><b style="left:1.3%;height:88px;opacity:0.13;animation-duration:2.29s;animation-delay:-0.75s"></b><b style="left:5.5%;height:57px;opacity:0.35;animation-duration:2.01s;animation-delay:-2.99s"></b></div>
@@ -263,9 +278,10 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 <span class="name">Alpha<span>Ra<em><u>i</u><svg viewBox="0 0 12 16.4" aria-hidden="true"><defs><linearGradient id="d" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#7fd0ff"/></linearGradient></defs><path d="M6 0C6 0 0 7.5 0 10.2A6 6 0 0 0 12 10.2C12 7.5 6 0 6 0Z" fill="url(#d)"/></svg></em>n</span></span></span> <span class="kind">Le jeu de lettres en français</span></h1>
 <p class="slogan">Il pleut des lettres,<br><span>faites des mots.</span></p>
 <p class="sub">Sans pub, sans compte et même sans connexion, sur téléphones et tablettes Android.</p>
-<!-- À LA SORTIE : remplacer cette ligne par le badge officiel Google Play avec le lien du jeu,
+<!-- À LA SORTIE : remplacer cette ligne et le bouton par le badge officiel Google Play avec le lien du jeu,
      et retirer « Bientôt sur Google Play » des balises description et og:description. -->
 <p class="soon">Bientôt sur Google Play</p>
+<a class="bouton" href="#suivre">Suivre la sortie</a>
 </div>
 <div class="scene" role="img" aria-label="Les lettres J et E tombent sur le U de PLUIE et forment le mot JEU.">
 <div class="t" style="--x:0;--y:2">P<i>3</i></div><div class="t" style="--x:1;--y:2">L<i>1</i></div><div class="t gold f0" style="--x:2;--y:2">U<i>1</i></div><div class="t" style="--x:3;--y:2">I<i>1</i></div><div class="t" style="--x:4;--y:2">E<i>1</i></div>
@@ -274,11 +290,54 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 </div>
 </section>
 
-<article>
-<section class="art"><div class="w">
-<h2>Un jeu de pluie, même quand il fait beau</h2>
-<p class="chapo">Vous êtes tranquillement à la plage, en plein été. Pas un nuage à l’horizon. En attendant la pluie, rien ne détend comme une bonne partie d’AlphaRain, le nouveau jeu de lettres en français qui amuse, fait réfléchir et enrichit le vocabulaire. Bientôt sur Android.<!-- À LA SORTIE : « disponible sur Android » --></p>
-<p>Ici, ce sont des lettres qui tombent. Parapluie inutile : un doigt suffit pour leur choisir une case. Une lettre se pose, une autre la suit, et peu à peu des mots apparaissent, à l’horizontale comme à la verticale. Il reste à les tracer et à les valider : les lettres disparaissent, la grille respire. Le joueur aussi.</p>
+<section class="film" id="video"><div class="w">
+<h2>Le jeu en 38 secondes</h2>
+<video controls playsinline preload="none" poster="media/video.jpg" width="1280" height="720" aria-label="Vidéo de présentation d’AlphaRain"><source src="media/alpharain.mp4" type="video/mp4"></video>
+</div></section>
+
+<section class="how" id="jeu"><div class="w">
+<div>
+<h2>Comment on joue</h2>
+<ol>
+<li><b>Placer.</b> On touche la case voulue, puis on touche encore pour lâcher la lettre.</li>
+<li><b>Tracer.</b> On glisse le doigt sur le mot, dans l’ordre de ses lettres.</li>
+<li><b>Valider.</b> Le mot disparaît, et la grille respire. Le joueur aussi.</li>
+</ol>
+<h3 class="mode">Valider ou attendre, tout est là</h3>
+<p>Patienter permet d’allonger un mot, ou d’en croiser jusqu’à quatre d’un seul geste. Mais pendant ce temps, la grille se remplit. Comme le parking de la plage un 15 août.</p>
+</div>
+<img src="media/pose.webp?v=2" width="720" height="1280" loading="lazy" alt="La lettre E tombe au-dessus de la colonne qui complète le mot PLUIE.">
+</div></section>
+
+<section class="atouts"><div class="w">
+<h2>Un jeu de mots sans pub et sans Wi-Fi</h2>
+<ul>
+<li><h3>Sans pub, sans compte</h3><p>Aucune publicité, aucune inscription, aucune donnée collectée.</p></li>
+<li><h3>Sans connexion</h3><p>Dans le train comme en avion : le dictionnaire est dans le jeu.</p></li>
+<li><h3>Du vocabulaire en plus</h3><p>Un mot rare est joué ? Sa définition s’affiche.</p></li>
+<li><h3>Un défi entre amis</h3><p>Un code à envoyer, et chacun reçoit exactement les mêmes lettres.</p></li>
+</ul>
+</div></section>
+
+<section class="mood"><div class="w">
+<h2>Vif le matin, zen le soir</h2>
+<p>Une partie de Chrono tient en une à cinq minutes, le temps d’un trajet. Le mode Zen prend le contre-pied : rien ne tombe tout seul, et la lettre attend que le joueur soit prêt. La météo dépend donc surtout de l’humeur.</p>
+<ul class="shots">
+<li><img src="media/chrono.webp?v=2" width="720" height="1280" loading="lazy" alt="Mode Chrono avec 8 secondes restantes et le mot VITE prêt à être validé."></li>
+<li><img src="media/mots-croises.webp?v=2" width="720" height="1280" loading="lazy" alt="Grille de jeu où le mot JOUR croise JEU, OUI et NUIT, validés d’un seul geste."></li>
+<li><img src="media/zen.webp?v=2" width="720" height="1280" loading="lazy" alt="Mode Zen en thème clair, avec le mot NEIGE tracé et la lettre S qui attend en haut."></li>
+</ul>
+<dl class="modes">
+<div><dt>Carte des niveaux</dt><dd>Un but par grille, un trophée tous les dix niveaux, et un parcours sans fin.</dd></div>
+<div><dt>Zen</dt><dd>Aucune pression : la lettre attend, le joueur prend son temps.</dd></div>
+<div><dt>Classique</dt><dd>Une centaine de lettres pour battre son record.</dd></div>
+<div><dt>Défi du jour</dt><dd>Chaque jour, le même tirage pour tous les joueurs.</dd></div>
+<div><dt>Chrono</dt><dd>Le plus de points possible, en 1 à 5 minutes.</dd></div>
+<div><dt>Survie</dt><dd>De plus en plus vite, jusqu’à la grille pleine.</dd></div>
+</dl>
+<p class="ouverts">Tous les modes sont ouverts dès la première partie.</p>
+<!-- À LA SORTIE : remplacer ce bouton par le badge officiel Google Play avec le lien du jeu -->
+<a class="bouton" href="#suivre">Suivre la sortie</a>
 </div></section>
 
 <!-- FAUX BULLETINS MÉTÉO : pour rire, à renouveler de temps en temps. Autant de beau temps que de pluie, aucun cliché régional, penser aux outre-mer et aux francophones. Orage ordinaire permis, jamais d’ouragan, d’inondation ni d’autre catastrophe -->
@@ -299,45 +358,6 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 <p class="vrai">Pour savoir s’il faut vraiment sortir le parapluie, ou sa crème solaire, mieux vaut demander à <a href="https://meteofrance.com/" rel="noopener">Météo-France</a>.</p>
 </div></section>
 
-<section class="film" id="video"><div class="w">
-<h2>Le jeu en 38 secondes</h2>
-<video controls playsinline preload="none" poster="media/video.jpg" width="1280" height="720" aria-label="Vidéo de présentation d’AlphaRain"><source src="media/alpharain.mp4" type="video/mp4"></video>
-</div></section>
-
-<section class="how" id="jeu"><div class="w">
-<div>
-<h2>Valider ou attendre, tout est là</h2>
-<p>Rien n’oblige à valider un mot dès qu’il apparaît. Patienter permet de l’allonger, d’atteindre les cases bonus placées plus haut, ou de croiser plusieurs mots autour d’une même lettre. Jusqu’à quatre mots, parfois, d’un seul geste.</p>
-<p>Le risque est à la mesure du gain : pendant ce temps, la grille se remplit. Comme le parking de la plage un 15 août.</p>
-<h3 class="mode">Comment on joue</h3>
-<ol>
-<li><b>Placer.</b> On touche la case voulue, puis on touche encore pour lâcher la lettre.</li>
-<li><b>Tracer.</b> On glisse le doigt sur le mot, dans l’ordre de ses lettres.</li>
-<li><b>Valider.</b> Les points tombent, et les mots croisés rapportent une prime.</li>
-</ol>
-</div>
-<img src="media/pose.webp" width="720" height="1280" loading="lazy" alt="La lettre E tombe au-dessus de la colonne qui complète le mot PLUIE.">
-</div></section>
-
-<section class="mood"><div class="w">
-<h2>Vif le matin, zen le soir</h2>
-<p>Une partie de Chrono tient en une à cinq minutes, le temps d’un trajet. Le mode Zen prend le contre-pied : rien ne tombe tout seul, et la lettre attend que le joueur soit prêt. La météo dépend donc surtout de l’humeur.</p>
-<ul class="shots">
-<li><img src="media/chrono.webp" width="720" height="1280" loading="lazy" alt="Mode Chrono avec 8 secondes restantes et le mot VITE prêt à être validé."></li>
-<li><img src="media/mots-croises.webp" width="720" height="1280" loading="lazy" alt="Grille de jeu où le mot JOUR croise JEU, OUI et NUIT, validés d’un seul geste."></li>
-<li><img src="media/zen.webp" width="720" height="1280" loading="lazy" alt="Mode Zen en thème clair, avec le mot NEIGE tracé et la lettre S qui attend en haut."></li>
-</ul>
-<dl class="modes">
-<div><dt>Carte des niveaux</dt><dd>Un parcours sans fin, avec des étoiles à gagner à chaque étape.</dd></div>
-<div><dt>Zen</dt><dd>Aucune pression : la lettre attend, le joueur prend son temps.</dd></div>
-<div><dt>Classique</dt><dd>Une centaine de lettres pour battre son record.</dd></div>
-<div><dt>Défi du jour</dt><dd>Chaque jour, le même tirage pour tous les joueurs.</dd></div>
-<div><dt>Chrono</dt><dd>Le plus de points possible, en 1 à 5 minutes.</dd></div>
-<div><dt>Survie</dt><dd>De plus en plus vite, jusqu’à la grille pleine.</dd></div>
-</dl>
-<p style="margin-top:2rem">La Carte, le Zen et le Classique sont ouverts d’emblée. Les étoiles gagnées ouvrent les autres modes.</p>
-</div></section>
-
 <!-- FAUX TÉMOIGNAGES : pour rire, signés par des lettres et des objets. Jamais d'étoiles, de note, de personne ni de journal, et pas de balisage d'avis -->
 <section class="avis"><div class="w">
 <h2>Ils en parlent…</h2>
@@ -355,21 +375,19 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 </div></section>
 
 <section class="art"><div class="w">
+<h2>Un jeu de pluie, même quand il fait beau</h2>
+<p class="chapo">Vous êtes tranquillement à la plage, en plein été. Pas un nuage à l’horizon. En attendant la pluie, rien ne détend comme une bonne partie d’AlphaRain, le nouveau jeu de lettres en français qui amuse, fait réfléchir et enrichit le vocabulaire. Bientôt sur Android.<!-- À LA SORTIE : « disponible sur Android » --></p>
 <h2>Un jeu très sérieux, juste pour le plaisir</h2>
 <p>Sous ses airs de petite averse, AlphaRain fait travailler les méninges. Faut-il valider JEU tout de suite, ou attendre le X de JEUX ? Garder une case libre pour croiser deux mots, ou jouer la sécurité ? Chaque lettre pose une question, et trouver la bonne réponse fait tout le plaisir du jeu.</p>
 <h2>Enrichir son vocabulaire, une goutte à la fois</h2>
 <p>Une ondée ? C’est une pluie soudaine, qui ne dure pas. Bon à savoir avant d’étendre le linge. Quand un mot peu courant est joué, sa définition s’affiche. D’un geste, le joueur le range dans son carnet de mots appris, qui grossit au fil des parties. Pas de leçon, pas de note : juste un joli mot à replacer au dîner.</p>
 <h2>Et quand il fait beau ?</h2>
 <p>On joue quand même. Un thème clair prend le relais en plein soleil, sur une serviette comme en terrasse. La seule averse au programme reste celle des lettres.</p>
-<h2>Un jeu de mots sans pub et sans Wi-Fi</h2>
-<p>AlphaRain se joue sans connexion Internet, dans le train comme en avion : le dictionnaire et les définitions sont dans le jeu. Il n’affiche aucune publicité, ne demande aucun compte et ne collecte aucune donnée. Seul le réseau peut rester dans les nuages.</p>
-<h2>Le même tirage pour deux</h2>
-<p>Pour défier un ami, il suffit de lui envoyer un code. Il reçoit exactement les mêmes lettres, dans le même ordre. Reste à savoir qui en fera le meilleur usage, et qui accusera les lettres.</p>
 <aside>
 <h2>En bref</h2>
 <dl>
 <div><dt>Genre</dt><dd>Application de jeu de lettres et de mots croisés, en solo ou en défi entre amis</dd></div>
-<div><dt>Langue</dt><dd>Français, plus de 190&nbsp;000 mots</dd></div>
+<div><dt>Langue</dt><dd>Français, plus de 200&nbsp;000 mots</dd></div>
 <div><dt>Difficulté</dt><dd>Cinq niveaux, de Facile à Expert</dd></div>
 <div><dt>Appareils</dt><dd>Téléphones et tablettes, à partir d’Android 7</dd></div>
 <div><dt>Météo</dt><dd>Pluie de lettres, sous tous les ciels</dd></div>
@@ -379,7 +397,7 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 </dl>
 </aside>
 </div></section>
-</article>
+
 
 <section class="read" id="mots"><div class="w">
 <h2>Pour le plaisir des mots</h2>
@@ -400,7 +418,7 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 
 <section class="follow" id="suivre"><div class="w">
 <h2>Suivez l’arrivée d’AlphaRain</h2>
-<p>C’est là que sa date de sortie sera annoncée.</p>
+<p>Choisissez votre réseau : sa date de sortie y sera annoncée.</p>
 <ul class="nets">
 <li><a href="https://www.instagram.com/alpharain.jeu/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</a></li>
 <li><a href="https://www.tiktok.com/@alpharain.jeu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a></li>
