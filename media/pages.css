@@ -36,3 +36,12 @@ footer{background:#12275f;color:#dbe9ff;padding:2.2rem 0;text-align:center}
 footer ul{list-style:none;padding:0;margin:.4rem 0 1.2rem}footer a{display:inline-block;padding:.45rem .6rem;color:#fff}
 @media(max-width:40rem){.mots{grid-template-columns:1fr}}
 @media(max-width:40rem){nav .w{width:100%;padding:0 .4rem}.w{width:calc(100% - 2rem)}header{padding:1.1rem 0 1.8rem}header h1{margin-top:1.1rem;font-size:1.9rem}header p{font-size:1.1rem}main h2{margin-top:2.2rem}}
+/* Les acrobates des lettres */
+main .ex{margin:1.2rem 0;padding:1.1rem 1.3rem;border-radius:1rem;background:linear-gradient(180deg,#1d439a,#12275f);color:#fff;font-weight:700;font-size:1.35rem;line-height:1.3;text-align:center;text-wrap:balance}
+main .puces b{min-width:2.4rem}
+main .essai b{color:#1d439a}
+details{margin-top:.8rem;border-radius:1rem;background:#dcebff}
+summary{padding:.9rem 1.2rem;font-weight:700;cursor:pointer}
+summary:focus-visible{outline:3px solid #ffcf4a}
+details p{margin:0;padding:0 1.2rem 1rem}
+main .note{margin-top:2.4rem;font-size:1rem;color:#33477c}

@@ -172,7 +172,7 @@ aside dt{font-weight:700}aside dd{margin:0}
 
 /* Lectures */
 .read{background:linear-gradient(180deg,#f4f9ff,#dcebff);color:#12275f;padding:clamp(3rem,7vw,5rem) 0;text-align:center}
-.read ul{list-style:none;padding:0;margin:2rem auto 0;max-width:58rem;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+.read ul{list-style:none;padding:0;margin:2rem auto 0;max-width:46rem;display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
 .read a{display:block;height:100%;padding:1.5rem 1.25rem;border-radius:1.1rem;background:#1d439a;color:#fff;text-decoration:none;font-weight:700;font-size:1.25rem;line-height:1.25}
 .read a:hover{background:#12275f}
 .read a span{display:block;margin-top:.5rem;font-weight:400;font-size:1rem;line-height:1.45;color:#dbe9ff}
@@ -243,16 +243,16 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 .nets a{justify-content:center;padding:.8rem .5rem}
 }
 @media(max-width:40rem) and (orientation:portrait){
-.hero{height:calc(100svh - 2.75rem);min-height:29rem;max-height:46rem;padding:min(2.6rem,6.2svh) 0 .7rem}
+.hero{height:calc(100svh - 2.75rem);min-height:29rem;max-height:46rem;padding:min(2.2rem,4.6svh) 0 .7rem}
 .hero .w{height:100%;display:flex;flex-direction:column;justify-content:space-evenly;gap:0}
-.logo{font-size:min(3rem,12.8vw,7.2svh)}
+.logo{font-size:min(3rem,12.4vw,6.6svh)}
 .kind{font-size:1.15rem;margin-top:.2rem}
 .slogan{font-size:min(1.7rem,4.6svh);margin-top:.5rem}
 .sub{margin:.5rem auto .6rem;font-size:min(.95rem,4.2vw);line-height:1.45}
 .soon{font-size:1.15rem;margin-bottom:.55rem}
 .bouton{padding:.65rem 1.6rem;font-size:1.15rem}
 nav .go{padding:.4rem .7rem;margin:0}
-.scene{--s:min(15.6vw,8.7svh,5rem);margin:0 auto}
+.scene{--s:min(15.6vw,7svh,5rem);margin:0 auto}
 }
 /* Téléphone couché : deux colonnes */
 @media(max-width:60rem) and (max-height:30rem) and (orientation:landscape){
@@ -300,11 +300,11 @@ nav .go{padding:.4rem .7rem;margin:0}
 <h2>Comment on joue</h2>
 <ol>
 <li><b>Placer.</b> On touche la case voulue, puis on touche encore pour lâcher la lettre.</li>
-<li><b>Tracer.</b> On glisse le doigt sur le mot, dans l’ordre de ses lettres.</li>
-<li><b>Valider.</b> Le mot disparaît, et la grille respire. Le joueur aussi.</li>
+<li><b>Tracer.</b> On glisse le doigt sur le mot, à l’horizontale ou à la verticale.</li>
+<li><b>Valider.</b> Les lettres disparaissent, celles du dessus retombent, et la pluie continue.</li>
 </ol>
 <h3 class="mode">Valider ou attendre, tout est là</h3>
-<p>Patienter permet d’allonger un mot, ou d’en croiser jusqu’à quatre d’un seul geste. Mais pendant ce temps, la grille se remplit. Comme le parking de la plage un 15 août.</p>
+<p>Rien n’oblige à valider un mot dès qu’il apparaît. Patienter permet de l’allonger, d’atteindre une case bonus placée plus haut, ou de croiser jusqu’à quatre mots d’un seul geste. Mais pendant ce temps, la grille se remplit. Comme le parking de la plage un 15 août.</p>
 </div>
 <img src="media/pose.webp?v=2" width="720" height="1280" loading="lazy" alt="La lettre E tombe au-dessus de la colonne qui complète le mot PLUIE.">
 </div></section>
@@ -313,8 +313,8 @@ nav .go{padding:.4rem .7rem;margin:0}
 <h2>Un jeu de mots sans pub et sans Wi-Fi</h2>
 <ul>
 <li><h3>Sans pub, sans compte</h3><p>Aucune publicité, aucune inscription, aucune donnée collectée.</p></li>
-<li><h3>Sans connexion</h3><p>Dans le train comme en avion : le dictionnaire est dans le jeu.</p></li>
-<li><h3>Du vocabulaire en plus</h3><p>Un mot rare est joué ? Sa définition s’affiche.</p></li>
+<li><h3>Sans connexion Internet</h3><p>Dans le train comme en avion, le dictionnaire et les définitions sont dans le jeu.</p></li>
+<li><h3>Du vocabulaire en plus</h3><p>Un mot peu courant est joué&nbsp;? Sa définition s’affiche.</p></li>
 <li><h3>Un défi entre amis</h3><p>Un code à envoyer, et chacun reçoit exactement les mêmes lettres.</p></li>
 </ul>
 </div></section>
@@ -377,6 +377,7 @@ nav .go{padding:.4rem .7rem;margin:0}
 <section class="art"><div class="w">
 <h2>Un jeu de pluie, même quand il fait beau</h2>
 <p class="chapo">Vous êtes tranquillement à la plage, en plein été. Pas un nuage à l’horizon. En attendant la pluie, rien ne détend comme une bonne partie d’AlphaRain, le nouveau jeu de lettres en français qui amuse, fait réfléchir et enrichit le vocabulaire. Bientôt sur Android.<!-- À LA SORTIE : « disponible sur Android » --></p>
+<p>Ici, ce sont des lettres qui tombent. Parapluie inutile : un doigt suffit pour leur choisir une case. Une lettre se pose, une autre la suit, et peu à peu des mots apparaissent. Il reste à les tracer et à les valider : les lettres disparaissent, la grille respire. Le joueur aussi.</p>
 <h2>Un jeu très sérieux, juste pour le plaisir</h2>
 <p>Sous ses airs de petite averse, AlphaRain fait travailler les méninges. Faut-il valider JEU tout de suite, ou attendre le X de JEUX ? Garder une case libre pour croiser deux mots, ou jouer la sécurité ? Chaque lettre pose une question, et trouver la bonne réponse fait tout le plaisir du jeu.</p>
 <h2>Enrichir son vocabulaire, une goutte à la fois</h2>
@@ -405,6 +406,7 @@ nav .go{padding:.4rem .7rem;margin:0}
 <li><a href="mots-avec-k-w-x-y-z/">Mots avec K, W, X, Y et Z<span>Les lettres difficiles, enfin faciles à placer.</span></a></li>
 <li><a href="mots-de-2-et-3-lettres/">Mots de 2 et 3 lettres<span>La liste des petits mots qui dépannent.</span></a></li>
 <li><a href="jeux-de-mots-pour-se-detendre/">5 jeux de mots pour se détendre<span>Seul ou à plusieurs, sans matériel ou presque.</span></a></li>
+<li><a href="acrobates-des-lettres/">Les acrobates des lettres<span>Écrire sans E, ou dans les deux sens : cinq défis à essayer.</span></a></li>
 </ul>
 </div></section>
 
