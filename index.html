@@ -126,8 +126,9 @@ video{display:block;width:100%;height:auto;max-width:56rem;aspect-ratio:16/9;mar
 .how{background:#ffcf4a;color:#12275f;padding:clamp(3rem,7vw,5rem) 0}
 .how .w{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(2rem,6vw,5rem);align-items:center;max-width:58rem}
 .how img{display:block;width:100%;max-width:19rem;height:auto;margin:auto;border-radius:1.1rem;box-shadow:0 12px 28px #6b480055}
-.how .mode{margin-top:1.8rem}
-.how ol{margin:.7rem 0 0;padding-left:1.4rem;display:grid;gap:.6rem}
+.how h3{margin-top:1.3rem}
+.how h3.mode{margin-top:1.8rem}
+.how ol{margin:.4rem 0 0;padding-left:1.4rem;display:grid;gap:.6rem}
 .how li::marker{font-weight:800}
 h3{font-weight:800;font-size:1.35rem;line-height:1.25}
 .how>.w p{margin-top:.9rem}
@@ -298,9 +299,13 @@ nav .go{padding:.4rem .7rem;margin:0}
 <section class="how" id="jeu"><div class="w">
 <div>
 <h2>Comment on joue</h2>
+<h3>Pour placer une lettre</h3>
 <ol>
 <li><b>Placer.</b> On touche la case voulue, puis on touche encore pour lâcher la lettre.</li>
-<li><b>Tracer.</b> On glisse le doigt sur le mot, à l’horizontale ou à la verticale.</li>
+</ol>
+<h3>Pour valider un mot</h3>
+<ol start="2">
+<li><b>Tracer.</b> On glisse le doigt sur le mot, à l’horizontale ou à la verticale. Les mots croisés s’ajoutent automatiquement.</li>
 <li><b>Valider.</b> Les lettres disparaissent, celles du dessus retombent, et la pluie continue.</li>
 </ol>
 <h3 class="mode">Valider ou attendre, tout est là</h3>
