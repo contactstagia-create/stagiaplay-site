@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<!-- Seul script du site, sans traceur. S'il change, recalculer son empreinte sha256 ci-dessous, sinon le navigateur le bloque. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-b77rRKpoO/29DdkmvFyPlYjCXBX6cCauaA3I1gph3tg='; style-src 'unsafe-inline'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<script>
+/* Renvoie vers la bonne page une adresse écrite avec d'autres majuscules, accents, tirets ou espaces.
+   Nouvelle page du site : ajouter une ligne (clé en minuscules, sans tiret ni accent). */
+(function () {
+  var pages = {
+    "": "/",
+    "alpharain": "/",
+    "alpharain/confidentialite": "/alpharain/confidentialite/",
+    "confidentialite": "/alpharain/confidentialite/",
+    "mentionslegales": "/mentions-legales/",
+    "acrobatesdeslettres": "/acrobates-des-lettres/",
+    "jeuxdemotspoursedetendre": "/jeux-de-mots-pour-se-detendre/",
+    "motsaveckwxyz": "/mots-avec-k-w-x-y-z/",
+    "motsde2et3lettres": "/mots-de-2-et-3-lettres/"
+  };
+  var p = location.pathname;
+  try { p = decodeURIComponent(p); } catch (e) {}
+  var cle = p.toLowerCase().replace(/\.html?\/?$/, "").replace(/(^|\/)index$/, "$1").split("/").map(function (s) {
+    return s.normalize("NFD").replace(/[^a-z0-9]/g, "");
+  }).filter(Boolean).join("/");
+  // Une adresse faite seulement de signes inconnus reste « introuvable »
+  if (!cle && !/^\/*(index(\.html?)?)?\/*$/i.test(p)) return;
+  var cible = Object.prototype.hasOwnProperty.call(pages, cle) ? pages[cle] : null;
+  if (cible && cible !== location.pathname) {
+    document.documentElement.style.display = "none";
+    location.replace(cible + location.search + location.hash);
+  }
+})();
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>Page introuvable – AlphaRain</title>
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/media/favicon-192.png">
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; min-height: 100vh; min-height: 100svh; box-sizing: border-box; padding: 1.5rem; display: grid; place-items: center; text-align: center; line-height: 1.5; background: #0f2158; color: #fff; }
+  img { width: 9rem; height: 9rem; }
+  h1 { font-size: 1.7rem; margin: .75rem 0 .25rem; }
+  p { margin: 0 0 1.5rem; font-size: 1.1rem; }
+  a { display: inline-block; padding: .75rem 1.5rem; border-radius: 999px; background: #fff; color: #0f2158; font-weight: 800; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+<img src="/media/logo.png" width="144" height="144" alt="AlphaRain">
+<h1>Page introuvable</h1>
+<p>Cette adresse n’existe pas.</p>
+<a href="/">Découvrir AlphaRain</a>
+</main>
+</body>
+</html>
