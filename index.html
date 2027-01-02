@@ -7,7 +7,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; media-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>AlphaRain : jeu de lettres sans pub pour Android</title>
-<meta name="description" content="Il pleut des lettres, faites des mots. AlphaRain, jeu de mots en français sans pub et sans connexion, pour se détendre et enrichir son vocabulaire. Bientôt sur Google Play.">
+<meta name="description" content="Il pleut des lettres, faites des mots. AlphaRain, jeu de mots en français sans pub et sans connexion, pour se détendre et enrichir son vocabulaire. Gratuit sur Google Play.">
 <link rel="canonical" href="https://alpharain.stagia.app/">
 <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="media/favicon-192.png">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="AlphaRain : jeu de lettres">
-<meta property="og:description" content="Il pleut des lettres, faites des mots. Bientôt sur Google Play.">
+<meta property="og:description" content="Il pleut des lettres, faites des mots. Disponible sur Google Play.">
 <meta property="og:url" content="https://alpharain.stagia.app/">
 <meta property="og:image" content="https://alpharain.stagia.app/media/partage.png">
 <meta property="og:image:width" content="1200">
@@ -39,6 +39,17 @@
     "https://www.facebook.com/alpharain.jeu/",
     "https://www.youtube.com/@AlphaRain-jeu"
    ]
+  },
+  {
+   "@type": "MobileApplication",
+   "name": "AlphaRain",
+   "url": "https://alpharain.stagia.app/",
+   "installUrl": "https://play.google.com/store/apps/details?id=com.stagiaplay.alpharain",
+   "operatingSystem": "Android 7.0 ou plus récent",
+   "applicationCategory": "GameApplication",
+   "inLanguage": "fr",
+   "image": "https://alpharain.stagia.app/media/icone-accueil-180.png",
+   "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}
   },
   {
    "@type": "VideoObject",
@@ -74,7 +85,12 @@ nav .go,.bouton{background:#ffcf4a;color:#12275f;font-weight:700;text-decoration
 nav .go{padding:.4rem .9rem;border-radius:.8rem;margin-left:.4rem}
 nav .go:hover,.bouton:hover{background:#ffdf85;color:#12275f}
 .bouton{display:inline-block;padding:.8rem 1.8rem;border-radius:1rem;font-size:1.25rem;line-height:1.3}
-.mood .bouton{background:#12275f;color:#fff;margin-top:1.4rem}.mood .bouton:hover{background:#1d439a}
+.badge{display:inline-block;border-radius:.6rem}
+.badge img{display:block;width:15rem;height:auto}
+.badge:hover img{transform:scale(1.03)}
+.mood .badge{margin-top:.6rem}
+.follow h3{margin-top:1.6rem}
+.follow h3+p{margin-top:.3rem}
 section[id]{scroll-margin-top:3.2rem}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
@@ -95,7 +111,6 @@ h1{font-size:inherit;font-weight:inherit}
 .slogan{font-weight:700;font-size:clamp(1.7rem,3.6vw,2.4rem);line-height:1.15;margin-top:.6rem}
 .slogan span{color:#ffcf4a}
 .sub{margin:.9rem auto 1.3rem;color:#dbe9ff;max-width:26rem;text-wrap:balance}
-.soon{color:#fff;font-weight:700;font-size:1.3rem;line-height:1.2;margin-bottom:.9rem}
 .scene{--s:min(5.4rem,16.6vw);position:relative;width:calc(var(--s)*5);height:calc(var(--s)*3);margin:auto}
 .t{position:absolute;left:calc(var(--s)*var(--x));top:calc(var(--s)*var(--y));width:calc(var(--s)*.93);height:calc(var(--s)*.93);border-radius:19%;background:linear-gradient(180deg,#fffdf6,#f3e2ba);box-shadow:0 .09em 0 #c4a569,0 .2em .3em #0a154066;color:#142f6e;font-weight:800;font-size:calc(var(--s)*.6);line-height:calc(var(--s)*.9);text-align:center}
 .t i{position:absolute;right:.45em;bottom:.4em;font:700 .24em/1 Outfit,sans-serif}
@@ -256,8 +271,7 @@ aside div{grid-template-columns:5.6rem 1fr;gap:.6rem}
 .kind{font-size:1.15rem;margin-top:.2rem}
 .slogan{font-size:min(1.7rem,4.6svh);margin-top:.5rem}
 .sub{margin:.5rem auto .6rem;font-size:min(.95rem,4.2vw);line-height:1.45}
-.soon{font-size:1.15rem;margin-bottom:.55rem}
-.bouton{padding:.65rem 1.6rem;font-size:1.15rem}
+.hero .badge img{width:min(12.5rem,31svh)}
 nav .go{padding:.4rem .6rem;margin:0}
 .scene{--s:min(15.6vw,7svh,5rem);margin:0 auto}
 }
@@ -266,15 +280,14 @@ nav .go{padding:.4rem .6rem;margin:0}
 .hero{padding:1rem 0 1.4rem}
 .hero .w{grid-template-columns:1.1fr 1fr;gap:1rem}
 .logo{font-size:2.6rem}
-.kind,.sub{font-size:1rem}.sub{margin:.4rem auto .5rem}.slogan{font-size:1.4rem}.soon{font-size:1.1rem;margin-bottom:.5rem}.bouton{padding:.5rem 1.4rem;font-size:1.1rem}
+.kind,.sub{font-size:1rem}.sub{margin:.4rem auto .5rem}.slogan{font-size:1.4rem}.hero .badge img{width:10.5rem}
 .scene{--s:min(8vw,20svh)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.rain{display:none}}
 </style>
 </head>
 <body>
-<!-- À LA SORTIE : « Suivre » devient « Installer », avec le lien Google Play -->
-<nav aria-label="Menu"><div class="w"><a class="nom" href="#haut" aria-label="AlphaRain, accueil"><img src="media/logo.png" width="144" height="144" alt=""><span>AlphaRain</span></a><a href="#video">Vidéo</a><a href="#jeu">Le jeu</a><a href="#meteo">Météo</a><a href="#mots">Les mots</a><a class="go" href="#suivre">Suivre</a></div></nav>
+<nav aria-label="Menu"><div class="w"><a class="nom" href="#haut" aria-label="AlphaRain, accueil"><img src="media/logo.png" width="144" height="144" alt=""><span>AlphaRain</span></a><a href="#video">Vidéo</a><a href="#jeu">Le jeu</a><a href="#meteo">Météo</a><a href="#mots">Les mots</a><a class="go" href="https://play.google.com/store/apps/details?id=com.stagiaplay.alpharain">Installer</a></div></nav>
 <main>
 <section class="hero" id="haut">
 <div class="rain" aria-hidden="true"><b style="left:0.7%;height:56px;opacity:0.32;animation-duration:2.27s;animation-delay:-0.27s"></b><b style="left:4.2%;height:85px;opacity:0.38;animation-duration:2.72s;animation-delay:-2.30s"></b><b style="left:8.9%;height:84px;opacity:0.22;animation-duration:2.69s;animation-delay:-2.48s"></b><b style="left:13.1%;height:110px;opacity:0.38;animation-duration:2.76s;animation-delay:-2.42s"></b><b style="left:18.8%;height:62px;opacity:0.17;animation-duration:2.01s;animation-delay:-2.60s"></b><b style="left:23.4%;height:104px;opacity:0.37;animation-duration:1.72s;animation-delay:-1.82s"></b><b style="left:26.6%;height:82px;opacity:0.19;animation-duration:1.95s;animation-delay:-0.84s"></b><b style="left:31.5%;height:102px;opacity:0.36;animation-duration:2.37s;animation-delay:-0.90s"></b><b style="left:35.5%;height:86px;opacity:0.32;animation-duration:2.04s;animation-delay:-2.30s"></b><b style="left:37.5%;height:77px;opacity:0.29;animation-duration:2.20s;animation-delay:-0.48s"></b><b style="left:41.9%;height:102px;opacity:0.34;animation-duration:1.71s;animation-delay:-1.39s"></b><b style="left:48.1%;height:83px;opacity:0.27;animation-duration:2.26s;animation-delay:-1.03s"></b><b style="left:52.2%;height:62px;opacity:0.14;animation-duration:2.88s;animation-delay:-1.91s"></b><b style="left:54.6%;height:61px;opacity:0.22;animation-duration:2.65s;animation-delay:-0.96s"></b><b style="left:59.1%;height:107px;opacity:0.21;animation-duration:2.78s;animation-delay:-2.12s"></b><b style="left:62.3%;height:87px;opacity:0.29;animation-duration:1.93s;animation-delay:-0.99s"></b><b style="left:66.1%;height:79px;opacity:0.13;animation-duration:2.10s;animation-delay:-0.25s"></b><b style="left:72.6%;height:68px;opacity:0.33;animation-duration:2.94s;animation-delay:-0.05s"></b><b style="left:74.7%;height:59px;opacity:0.34;animation-duration:2.17s;animation-delay:-2.83s"></b><b style="left:79.8%;height:102px;opacity:0.14;animation-duration:2.46s;animation-delay:-2.68s"></b><b style="left:82.9%;height:66px;opacity:0.23;animation-duration:2.95s;animation-delay:-0.99s"></b><b style="left:86.1%;height:52px;opacity:0.25;animation-duration:2.11s;animation-delay:-2.41s"></b><b style="left:93.2%;height:86px;opacity:0.15;animation-duration:2.97s;animation-delay:-1.27s"></b><b style="left:94.9%;height:53px;opacity:0.14;animation-duration:2.63s;animation-delay:-1.79s"></b><b style="left:1.3%;height:88px;opacity:0.13;animation-duration:2.29s;animation-delay:-0.75s"></b><b style="left:5.5%;height:57px;opacity:0.35;animation-duration:2.01s;animation-delay:-2.99s"></b></div>
@@ -285,10 +298,7 @@ nav .go{padding:.4rem .6rem;margin:0}
 <span class="name"><span>AlphaRain</span><svg viewBox="0 0 12 16.4" aria-hidden="true"><defs><linearGradient id="d" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#7fd0ff"/></linearGradient></defs><path d="M6 0C6 0 0 7.5 0 10.2A6 6 0 0 0 12 10.2C12 7.5 6 0 6 0Z" fill="url(#d)"/></svg></span></span> <span class="kind">Le jeu de lettres en français</span></h1>
 <p class="slogan">Il pleut des lettres,<br><span>faites des mots.</span></p>
 <p class="sub">Gratuit, sans pub, sans compte et hors&nbsp;ligne, sur téléphones et tablettes Android.</p>
-<!-- À LA SORTIE : remplacer cette ligne et le bouton par le badge officiel Google Play avec le lien du jeu,
-     et retirer « Bientôt sur Google Play » des balises description et og:description. -->
-<p class="soon">Bientôt sur Google Play</p>
-<a class="bouton" href="#suivre">Suivre la sortie</a>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.stagiaplay.alpharain"><img src="media/google-play.png" width="646" height="250" alt="Disponible sur Google Play"></a>
 </div>
 <div class="scene" role="img" aria-label="Les lettres J et E tombent sur le U de PLUIE et forment le mot JEU.">
 <div class="t" style="--x:0;--y:2">P<i>3</i></div><div class="t" style="--x:1;--y:2">L<i>1</i></div><div class="t gold f0" style="--x:2;--y:2">U<i>1</i></div><div class="t" style="--x:3;--y:2">I<i>1</i></div><div class="t" style="--x:4;--y:2">E<i>1</i></div>
@@ -347,8 +357,7 @@ nav .go{padding:.4rem .6rem;margin:0}
 <div><dt>Survie</dt><dd>De plus en plus vite, jusqu’à la grille pleine.</dd></div>
 </dl>
 <p class="ouverts">Tous les modes sont ouverts dès la première partie.</p>
-<!-- À LA SORTIE : remplacer ce bouton par le badge officiel Google Play avec le lien du jeu -->
-<a class="bouton" href="#suivre">Suivre la sortie</a>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.stagiaplay.alpharain"><img src="media/google-play.png" width="646" height="250" alt="Disponible sur Google Play"></a>
 </div></section>
 
 <!-- FAUX BULLETINS MÉTÉO : pour rire, à renouveler de temps en temps. Autant de beau temps que de pluie, aucun cliché régional, penser aux outre-mer et aux francophones. Orage ordinaire permis, jamais d’ouragan, d’inondation ni d’autre catastrophe -->
@@ -363,8 +372,7 @@ nav .go{padding:.4rem .6rem;margin:0}
 <li><div class="t" aria-hidden="true">W<i>10</i></div><h3>Cet après-midi</h3><p>Légère brise de W en bord de mer. Les surfeurs cherchent encore une voyelle.</p></li>
 <li><div class="t" aria-hidden="true">Z<i>10</i></div><h3>Ce soir</h3><p>Ciel dégagé en mode Zen. Les lettres attendent, le chat dort sur la télécommande.</p></li>
 </ul>
-<!-- À LA SORTIE : remplacer par la version avec badge (AR21) -->
-<video controls playsinline preload="none" poster="media/meteo-robot.webp" width="720" height="1280" aria-label="Vidéo : le robot météo d’AlphaRain présente la météo du jeu de lettres"><source src="media/meteo-robot.mp4" type="video/mp4"></video>
+<video controls playsinline preload="none" poster="media/meteo-robot.webp?v=2" width="720" height="1280" aria-label="Vidéo : le robot météo d’AlphaRain présente la météo du jeu de lettres"><source src="media/meteo-robot.mp4?v=2" type="video/mp4"></video>
 </div>
 <p class="vrai">Pour savoir s’il faut vraiment sortir le parapluie, ou sa crème solaire, mieux vaut demander à <a href="https://meteofrance.com/" rel="noopener">Météo-France</a>.</p>
 </div></section>
@@ -387,7 +395,7 @@ nav .go{padding:.4rem .6rem;margin:0}
 
 <section class="art"><div class="w">
 <h2>Un jeu de pluie, même quand il fait beau</h2>
-<p class="chapo">Vous êtes tranquillement à la plage, en plein été. Pas un nuage à l’horizon. En attendant la pluie, rien ne détend comme une bonne partie d’AlphaRain, le nouveau jeu de lettres en français qui amuse, fait réfléchir et enrichit le vocabulaire. Bientôt sur Android.<!-- À LA SORTIE : « disponible sur Android » --></p>
+<p class="chapo">Vous êtes tranquillement à la plage, en plein été. Pas un nuage à l’horizon. En attendant la pluie, rien ne détend comme une bonne partie d’AlphaRain, le nouveau jeu de lettres en français qui amuse, fait réfléchir et enrichit le vocabulaire. Disponible sur Android.</p>
 <p>Ici, ce sont des lettres qui tombent. Parapluie inutile : un doigt suffit pour leur choisir une case. Une lettre se pose, une autre la suit, et peu à peu des mots apparaissent. Il reste à les tracer et à les valider : les lettres disparaissent, la grille respire. Le joueur aussi.</p>
 <h2>Un jeu très sérieux, juste pour le plaisir</h2>
 <p>Sous ses airs de petite averse, AlphaRain fait travailler les méninges. Faut-il valider JEU tout de suite, ou attendre le X de JEUX ? Garder une case libre pour croiser deux mots, ou jouer la sécurité ? Chaque lettre pose une question, et trouver la bonne réponse fait tout le plaisir du jeu.</p>
@@ -404,8 +412,7 @@ nav .go{padding:.4rem .6rem;margin:0}
 <div><dt>Appareils</dt><dd>Téléphones et tablettes, à partir d’Android 7</dd></div>
 <div><dt>Météo</dt><dd>Pluie de lettres, sous tous les ciels</dd></div>
 <div><dt>Éditeur</dt><dd>StagiaPlay</dd></div>
-<!-- À LA SORTIE : mettre à jour cette ligne -->
-<div><dt>Sortie</dt><dd>Bientôt sur Google Play</dd></div>
+<div><dt>Sortie</dt><dd>2 janvier 2027, sur <a href="https://play.google.com/store/apps/details?id=com.stagiaplay.alpharain">Google Play</a></dd></div>
 </dl>
 </aside>
 </div></section>
@@ -430,8 +437,10 @@ nav .go{padding:.4rem .6rem;margin:0}
 </main>
 
 <section class="follow" id="suivre"><div class="w">
-<h2>Suivez l’arrivée d’AlphaRain</h2>
-<p>Choisissez votre réseau : sa date de sortie y sera annoncée.</p>
+<h2>À vous de jouer</h2>
+<a class="badge" href="https://play.google.com/store/apps/details?id=com.stagiaplay.alpharain"><img src="media/google-play.png" width="646" height="250" alt="Disponible sur Google Play"></a>
+<h3>Suivez AlphaRain</h3>
+<p>Devinettes, vidéos et météo des lettres : choisissez votre réseau.</p>
 <ul class="nets">
 <li><a href="https://www.instagram.com/alpharain.jeu/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</a></li>
 <li><a href="https://www.tiktok.com/@alpharain.jeu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a></li>
@@ -442,7 +451,7 @@ nav .go{padding:.4rem .6rem;margin:0}
 <a href="mailto:alpharain@stagia.app">alpharain@stagia.app</a>
 <a href="alpharain/confidentialite/">Règles de confidentialité</a>
 <a href="mentions-legales/">Mentions légales</a>
-<small>Google Play est une marque de Google LLC.</small>
+<small>Google Play et le logo Google Play sont des marques de Google LLC.</small>
 </footer>
 </div></section>
 </body>
